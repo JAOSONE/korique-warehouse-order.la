@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Order">
+<title>Korique Order</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#fff}
+body{display:flex;flex-direction:column}
+iframe{width:100%;flex:1;min-height:0;border:0;display:block}
+button{position:absolute;z-index:1;top:calc(3px + env(safe-area-inset-top,0px));left:calc(11px + env(safe-area-inset-left,0px));height:30px;border:0;border-radius:999px;background:#4b5677;color:#fff;font:600 14px system-ui;padding:0 14px}
+button[hidden]{display:none}
+</style>
+</head>
+<body>
+<button id="back" type="button" hidden onclick="history.back()">‹ ກັບຄືນ</button>
+<iframe src="https://script.google.com/macros/s/AKfycbyUN-J6z10VlFbU1X9FEZ3raz39tYRMlRvL-vxIYnY9-KNfCj0CZQ4P0QVGL-Dbx8Pb/exec" title="Korique Order" allow="camera; clipboard-write"></iframe>
+<script>if(history.length>1)document.getElementById('back').hidden=false</script>
+</body>
+</html>

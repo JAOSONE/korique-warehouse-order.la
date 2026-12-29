@@ -18,6 +18,14 @@ button[hidden]{display:none}
 <body>
 <button id="back" type="button" hidden onclick="history.back()">‹ ກັບຄືນ</button>
 <iframe src="https://script.google.com/macros/s/AKfycbyUN-J6z10VlFbU1X9FEZ3raz39tYRMlRvL-vxIYnY9-KNfCj0CZQ4P0QVGL-Dbx8Pb/exec" title="Korique Order" allow="camera; clipboard-write"></iframe>
+<style>#load{position:fixed;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#243159;color:#fff;font:700 30px system-ui;transition:opacity .3s}
+#load i{width:36px;height:36px;border-radius:50%;border:4px solid #ffffff40;border-top-color:#fff;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}</style>
+<div id="load" role="status" aria-label="Loading">korique<i></i></div>
+<script>(function(){var l=document.getElementById('load'),f=document.querySelector('iframe');
+function hide(){l.style.opacity=0;setTimeout(function(){l.remove()},300)}
+f.addEventListener('load',function(){setTimeout(hide,1200)},{once:true});setTimeout(hide,12000)})();</script>
+
 <script>if(history.length>1)document.getElementById('back').hidden=false</script>
 </body>
 </html>
